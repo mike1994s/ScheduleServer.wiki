@@ -16,3 +16,6 @@ set NODE_PATH .
 после проделанной работы вы должны также 
 node fillTeachers.js 
 это создаст базу данных с преподавателями
+
+пишем 
+npm install socket.io
