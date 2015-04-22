@@ -19,3 +19,5 @@ node fillTeachers.js
 
 пишем 
 npm install socket.io
+пишем
+bower install eonasdan-bootstrap-datetimepicker#latest --save
